@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Automobile sales across economic periods · HU JIAYI</title>
+<style>
+:root{color-scheme:light;font:100%/1.55 "Source Sans 3",Arial,sans-serif;color:#152d3d;background:#f7fafb}
+*{box-sizing:border-box}body{max-width:58rem;margin:auto;padding:2rem clamp(1rem,5vw,4rem) 4rem}nav{display:flex;flex-wrap:wrap;gap:.8rem 1.5rem;border-bottom:1px solid #adc5ce;padding-bottom:1rem}a{color:#075d74;text-underline-offset:.2em}
+header{padding:3rem 0 1rem}header p{max-width:44rem}.meta{color:#386173;font-size:.95rem}h1,h2{line-height:1.12;color:#102e40}h1{font-family:"STIX Two Text",Georgia,serif;font-size:clamp(2.5rem,6vw,4.6rem);letter-spacing:-.04em;margin:.4rem 0 1rem}h2{font-size:1.55rem;margin-top:2rem}
+figure{margin:1.5rem 0;border-block:1px solid #adc5ce;padding:1.2rem 0}figcaption{font-weight:bold;margin-bottom:1rem}.row{display:grid;grid-template-columns:8.5rem 1fr 3.1rem;align-items:center;column-gap:.55rem;margin:.6rem 0}.track{background:#dfe9ed;height:.9rem}.bar{height:100%;background:#09738b}.value{text-align:right;font-variant-numeric:tabular-nums}.small{font-size:.94rem}.files{display:flex;gap:1.2rem;flex-wrap:wrap}footer{border-top:1px solid #adc5ce;margin-top:2.5rem;padding-top:1rem}@media(max-width:400px){.row{grid-template-columns:7.3rem 1fr 3rem;font-size:.92rem}}
+</style></head><body><nav aria-label="Project navigation"><a href="https://rachelhuyx.github.io/data-science-portfolio/">Portfolio</a><a href="https://github.com/rachelHuYx/cisc7204-assignment02-auto-sales">GitHub repository</a></nav>
+<main><header><p class="meta">HU JIAYI · CISC7204 Assignment 02 · Module 05 Final Lab 01</p>
+<h1>Automobile sales across economic periods</h1><p>In the course dataset, sports cars showed the widest gap between recession and non-recession sales. How large was the difference, and did it hold across the other vehicle types?</p></header>
+<section><h2>Sales were lower across all five vehicle types</h2>
+<p>The average fell from <strong>3,680</strong> vehicles per observation outside a recession to <strong>1,382</strong> during a recession. For each vehicle type, I divided the difference between the two period means by its non-recession mean.</p>
+<figure><figcaption>Percentage lower during recession periods</figcaption>
+<div class="row"><span>Sports</span><div class="track"><div class="bar" style="width:76.3%"></div></div><span class="value">76.3%</span></div>
+<div class="row"><span>Executive car</span><div class="track"><div class="bar" style="width:74.7%"></div></div><span class="value">74.7%</span></div>
+<div class="row"><span>Small family car</span><div class="track"><div class="bar" style="width:58.7%"></div></div><span class="value">58.7%</span></div>
+<div class="row"><span>Medium family car</span><div class="track"><div class="bar" style="width:56.6%"></div></div><span class="value">56.6%</span></div>
+<div class="row"><span>Supermini</span><div class="track"><div class="bar" style="width:46.2%"></div></div><span class="value">46.2%</span></div>
+</figure><p>The relative gap for sports cars was about 30 percentage points wider than for superminis. These group averages describe the teaching dataset. Other differences between periods could also explain part of the gap.</p></section>
+<section><h2>Inspect the analysis</h2><p>This exhibit draws on my individual visualization work for our pair assignment. Task 1.3 of the IBM Skills Network automobile sales lab compares period averages in pandas. The repository contains the calculation and both original summary tables.</p><p class="files"><a href="data/vehicle-means.csv">Vehicle means (CSV)</a><a href="data/period-means.csv">Period means (CSV)</a><a href="https://github.com/rachelHuYx/cisc7204-assignment02-auto-sales/blob/main/analysis.py">Analysis code</a></p></section></main><footer class="small">HU JIAYI · Data science portfolio</footer></body></html>
